@@ -15,7 +15,8 @@ public class CajaRegistradora {
             new ProductoFisico("Regla",    1.20),        // this(...): stock 0
             new ProductoFisico("Carpeta",  3.10,  8),
             new ProductoPerecible("Yogur", 1.20, 8, 2),  // Desafío 3
-            new ProductoDigital("Tarjeta", 10.00, "EPN-2026")
+            new ProductoDigital("Tarjeta", 10.00, "EPN-2026"),
+            new ProductoMayoreo("Resaltador", 1.20, 40, 10, 0.20)
         };
         int[] carrito = new int[catalogo.length];   // unidades compradas
         System.out.println("Catálogo cargado: " + Producto.getCreados()
