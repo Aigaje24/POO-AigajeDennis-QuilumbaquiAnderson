@@ -22,12 +22,20 @@ public class ProductoFisico extends Producto {
         return stock;
     }
  
-    public boolean reponer(int cantidad) {
+    /*public boolean reponer(int cantidad) {
         if (cantidad <= 0) {
             return false;
         }
         stock += cantidad;
         return true;
+    }*/
+    public void reponer(int cantidad) {
+        if (cantidad <= 0) {
+            throw new IllegalArgumentException(
+                    "Cantidad inválida: " + cantidad);
+        }
+
+        stock += cantidad;
     }
  
     // Lab S8 · Parte IV: dos fallos, dos tipos de excepción
